@@ -1,0 +1,12 @@
+numba
+torch
+numpy
+networkx
+scikit-learn
+transformers
+matplotlib
+scipy
+optuna
+datasets
+pot
+accelerate
